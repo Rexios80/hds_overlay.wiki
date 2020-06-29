@@ -14,6 +14,5 @@ Before creating an issue, try these troubleshooting steps:
 2. If you are running the app in the Program Files folder, try moving the files somewhere else. There might be a permissions issue.
 3. Make sure you have the [prerequisites](https://github.com/Rexios80/Health-Data-Server-Overlay#prerequisites) properly installed.
 4. Try running the setup script again.
-5. If nothing else works, [open a Command Prompt in the server app folder](https://www.howtogeek.com/howto/windows-vista/stupid-geek-tricks-open-a-command-prompt-from-the-desktop-right-click-menu/) and run the setup and start scripts from there to see any errors they output. If you are not on Windows, do the equivalent for your operating system.
 
 Still have a problem? [Create an issue](https://github.com/Rexios80/Health-Data-Server-Overlay/issues/new?assignees=&labels=&template=bug-report.md&title=)
