@@ -7,6 +7,7 @@ Before creating an issue, try these troubleshooting steps:
 
 ### App issues
 1. If you run into issues installing the app on the watch, try installing from the App Store on the watch itself.
+2. If the app does not seem to be collecting heart rate or calorie data, make sure the app has the correct Health permissions in the watch settings.
 ### Server issues
 1. If you are running the app in the Program Files folder, try moving the files somewhere else. There might be a permissions issue.
 
