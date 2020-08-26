@@ -10,6 +10,6 @@ Before creating an issue, try these troubleshooting steps:
 2. If the app does not seem to be collecting heart rate or calorie data, make sure the app has the correct Health permissions in the watch settings.
 ### Server issues
 1. If you are running the server application in the Program Files folder, try moving the files somewhere else. There might be a permissions issue.
-2. If the server is crashing, try running it from the command line to see any errors it is printing out.
+2. If the server application is closing instantly, try running it from the command line to see any errors it is printing out (this should no longer be necessary).
 
 Still have a problem? [Create an issue](https://github.com/Rexios80/Health-Data-Server-Overlay/issues/new?assignees=&labels=&template=bug-report.md&title=)
