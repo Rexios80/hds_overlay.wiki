@@ -5,6 +5,7 @@ Before creating an issue, try these troubleshooting steps:
 2. [Try these troubleshooting steps from Apple](https://support.apple.com/en-us/HT201398)
 3. Make sure the watch and server are on the same network
 4. [Open the inbound port (default is 3476) in the Windows Firewall](https://www.howtogeek.com/394735/how-do-i-open-a-port-on-windows-firewall/)
+5. If you have third party "internet security" software, try disabling it
 
 ### App issues
 1. If you run into issues installing the app on the watch, try installing from the App Store on the watch itself.
