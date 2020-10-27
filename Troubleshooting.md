@@ -4,8 +4,8 @@ Before creating an issue, try these troubleshooting steps:
 1. Make sure the overlay and watch app are both on the latest version. Please read the release notes for new versions.
 2. [Try these troubleshooting steps from Apple](https://support.apple.com/en-us/HT201398)
 3. Make sure the watch/phone and overlay are on the same network
-4. [Open the inbound port (default is 3476) in the Windows Firewall](https://www.howtogeek.com/394735/how-do-i-open-a-port-on-windows-firewall/)
-5. If you have third party "internet security" software, try uninstalling it
+4. If you have third party "internet security" software, try uninstalling it
+5. [Open the inbound port (default is 3476) in the Windows Firewall](https://www.howtogeek.com/394735/how-do-i-open-a-port-on-windows-firewall/)
 
 ### App issues
 1. If you run into issues installing the app on the watch, try installing from the App Store on the watch itself.
