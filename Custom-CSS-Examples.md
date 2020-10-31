@@ -1,4 +1,4 @@
-# Basic Example
+# Basic example
 ![CSS Example](https://github.com/Rexios80/Health-Data-Server-Overlay/raw/master/readme_assets/cssExample.png)
 ```
 .hrText {
