@@ -10,6 +10,6 @@ Before creating an issue, try these troubleshooting steps:
 ### App issues
 1. If you run into issues installing the app on the watch, try installing from the App Store on the watch itself.
 2. If the app does not seem to be collecting heart rate or calorie data, make sure the app has the correct Health permissions.
-    - Open the Settings app on the watch and go to `Health > Apps > Health Data Server` and make sure everything is turned on
+    - Open the Settings app on the watch, go to `Health > Apps > Health Data Server`, and make sure everything is turned on
 
 Still have a problem? Ask for help in the [support Discord server](https://discord.gg/FayYYcm) or [create an issue](https://github.com/Rexios80/Health-Data-Server-Overlay/issues/new?assignees=&labels=&template=bug-report.md&title=).
