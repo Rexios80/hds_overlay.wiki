@@ -1,6 +1,9 @@
 Before creating an issue, try these troubleshooting steps:
 
-### Connection issues
+### OBS issues
+1. Make sure you have Browser Hardware Acceleration enabled in the OBS settings
+
+### Connection issues (desktop app only)
 1. Make sure the overlay and watch app are both on the latest version. Please read the release notes for new versions.
 2. [Try these troubleshooting steps from Apple](https://support.apple.com/en-us/HT201398)
 3. Make sure the watch/phone and overlay are on the same network
